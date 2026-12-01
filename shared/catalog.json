@@ -195,6 +195,11 @@
       "price": 160000,
       "template": "hanniel"
     },
+    "Custom Birthday Hampers::hanniel": {
+      "name": "Custom Birthday Hampers",
+      "price": 82000,
+      "template": "hanniel"
+    },
     "Custom Christmas Hampers::hanniel": {
       "name": "Custom Christmas Hampers",
       "price": 50000,
@@ -350,6 +355,11 @@
       "price": 160000,
       "template": "hanniel-dp"
     },
+    "Custom Birthday Hampers::hanniel-dp": {
+      "name": "Custom Birthday Hampers",
+      "price": 82000,
+      "template": "hanniel-dp"
+    },
     "Custom Christmas Hampers::hanniel-dp": {
       "name": "Custom Christmas Hampers",
       "price": 50000,
@@ -458,6 +468,11 @@
     "Custom Banana Loaf::hanniel-fi": {
       "name": "Custom Banana Loaf",
       "price": 160000,
+      "template": "hanniel-fi"
+    },
+    "Custom Birthday Hampers::hanniel-fi": {
+      "name": "Custom Birthday Hampers",
+      "price": 82000,
       "template": "hanniel-fi"
     },
     "Custom Christmas Hampers::hanniel-fi": {

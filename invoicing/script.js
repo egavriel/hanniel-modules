@@ -4,8 +4,13 @@ let currentTemplate = 'hanniel'; // Track current template for item filtering
 // Template Configurations
 const templates = {
     "christmas": {
-        name: "Christmas 2025",
-        background: (typeof christmasBgBase64 !== 'undefined') ? `url('${christmasBgBase64}')` : "url('invoice_bg.png')",
+        name: "Christmas 2026 - Little Hanniel",
+        background: "url('invoice_bg_christmas_2026b.jpg')",
+        textColor: "#5A4A3A"
+    },
+    "christmashp": {
+        name: "Christmas 2026 - Hanniel Patisserie",
+        background: "url('invoice_bg_christmas_hp_2026b.jpg')",
         textColor: "#5A4A3A"
     },
     "cny": {
@@ -113,6 +118,9 @@ function switchTemplate(templateId) {
     const headerSection = document.getElementById('header-section');
     const depositSubheader = document.getElementById('deposit-subheader');
     const footerContainer = document.getElementById('footer-positioning-container');
+    const christmashpInfo = document.getElementById('christmashpAdditionalInfo');
+    if (christmashpInfo) christmashpInfo.classList.add('hidden');
+    if (invoiceHeader) invoiceHeader.style.marginTop = '';
 
     if (templateId === 'hanniel' || templateId === 'hanniel-dp' || templateId === 'hanniel-fi') {
         invoiceHeader.style.visibility = 'hidden';
@@ -218,6 +226,17 @@ function switchTemplate(templateId) {
         if (eidInfo) eidInfo.classList.add('hidden');
         const eidhpInfo = document.getElementById('eidhpAdditionalInfo');
         if (eidhpInfo) eidhpInfo.classList.remove('hidden');
+    } else if (templateId === 'christmas' || templateId === 'christmashp') {
+        // Christmas 2026 — INVOICE top-right, BILL TO pushed below top-left gift art
+        invoiceHeader.style.visibility = 'visible';
+        headerSection.style.marginBottom = '100px';
+        if (footerContainer) footerContainer.style.bottom = (templateId === 'christmashp') ? '395px' : '275px';
+        if (depositSubheader) depositSubheader.style.display = 'none';
+        ['cnyAdditionalInfo','cnyhpAdditionalInfo','eidAdditionalInfo','eidhpAdditionalInfo'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.classList.add('hidden');
+        });
+        if (templateId === 'christmashp' && christmashpInfo) christmashpInfo.classList.remove('hidden');
     } else {
         invoiceHeader.style.visibility = 'visible';
         headerSection.style.marginBottom = ''; // Reverts to CSS default (mb-12)

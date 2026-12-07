@@ -22,12 +22,12 @@ interface TemplateConfig {
 
 const TEMPLATE_CONFIGS: Record<string, TemplateConfig> = {
   christmas: {
-    bgFile: "invoice_bg_christmas_2026.jpg", bgMime: "image/jpeg", textColor: "#5A4A3A",
-    invoiceHeaderVisible: true, headerMarginBottom: "", footerBottom: "240px",
+    bgFile: "invoice_bg_christmas_2026b.jpg", bgMime: "image/jpeg", textColor: "#5A4A3A",
+    invoiceHeaderVisible: true, headerMarginBottom: "100px", footerBottom: "275px",
   },
   christmashp: {
-    bgFile: "invoice_bg_christmas_hp_2026.jpg", bgMime: "image/jpeg", textColor: "#5A4A3A",
-    invoiceHeaderVisible: true, headerMarginBottom: "48px", footerBottom: "375px",
+    bgFile: "invoice_bg_christmas_hp_2026b.jpg", bgMime: "image/jpeg", textColor: "#5A4A3A",
+    invoiceHeaderVisible: true, headerMarginBottom: "100px", footerBottom: "395px",
     additionalInfo: { phone: "+62 851-2135-9493", ig: "hanniel.patisserie (IG)" },
     additionalInfoBottom: "210px",
   },

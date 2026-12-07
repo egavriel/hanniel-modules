@@ -50,7 +50,7 @@ const SPEC = {
             required: false,
             schema: {
               type: "string",
-              enum: ["christmas", "cny", "cnyhp", "eid", "eidhp", "hanniel", "hanniel-dp", "hanniel-fi"],
+              enum: ["christmas", "cny", "cnyhp", "eid", "eidhp", "hanniel", "hanniel-dp", "hanniel-fi", "christmashp"],
             },
             description: "Filter products by template ID",
           },
@@ -200,7 +200,7 @@ const SPEC = {
         properties: {
           template: {
             type: "string",
-            enum: ["christmas", "cny", "cnyhp", "eid", "eidhp", "hanniel", "hanniel-dp", "hanniel-fi"],
+            enum: ["christmas", "cny", "cnyhp", "eid", "eidhp", "hanniel", "hanniel-dp", "hanniel-fi", "christmashp"],
           },
           customer_name: { type: "string" },
           items: { type: "array", items: { $ref: "#/components/schemas/InvoiceItem" }, minItems: 1 },

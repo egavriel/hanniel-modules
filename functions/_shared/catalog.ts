@@ -112,6 +112,7 @@ export const TEMPLATE_FEATURES: Record<string, TemplateInfo["features"]> = {
   hanniel:      { discount: true, courtesy_adjustment: false, deposit: false, item_description: false, balance_due: false },
   "hanniel-dp": { discount: true, courtesy_adjustment: true,  deposit: true,  item_description: true,  balance_due: false },
   "hanniel-fi": { discount: true, courtesy_adjustment: true,  deposit: true,  item_description: true,  balance_due: true },
+  christmashp:  { discount: true, courtesy_adjustment: false, deposit: false, item_description: false, balance_due: false },
 };
 
 const TEMPLATE_LABELS: Record<string, string> = {
@@ -123,6 +124,7 @@ const TEMPLATE_LABELS: Record<string, string> = {
   hanniel:      "Hanniel",
   "hanniel-dp": "Hanniel Deposit",
   "hanniel-fi": "Hanniel Final Invoice",
+  christmashp:  "Christmas Hamper (Hanniel Patisserie)",
 };
 
 export async function getAllTemplates(env: CatalogEnv): Promise<TemplateInfo[]> {

@@ -121,6 +121,8 @@ function switchTemplate(templateId) {
     const christmashpInfo = document.getElementById('christmashpAdditionalInfo');
     if (christmashpInfo) christmashpInfo.classList.add('hidden');
     if (invoiceHeader) invoiceHeader.style.marginTop = '';
+    const invoiceMetaEl = document.getElementById('invoice-meta');
+    if (invoiceMetaEl) invoiceMetaEl.style.marginTop = '';
 
     if (templateId === 'hanniel' || templateId === 'hanniel-dp' || templateId === 'hanniel-fi') {
         invoiceHeader.style.visibility = 'hidden';
@@ -229,7 +231,9 @@ function switchTemplate(templateId) {
     } else if (templateId === 'christmas' || templateId === 'christmashp') {
         // Christmas 2026 — INVOICE top-right, BILL TO pushed below top-left gift art
         invoiceHeader.style.visibility = 'visible';
-        headerSection.style.marginBottom = '160px';
+        // Invoice No/Date: +20px clear of the INVOICE wordmark; BILL TO stays put (160 - 20)
+        if (invoiceMetaEl) invoiceMetaEl.style.marginTop = '28px';
+        headerSection.style.marginBottom = '140px';
         if (footerContainer) footerContainer.style.bottom = (templateId === 'christmashp') ? '395px' : '275px';
         if (depositSubheader) depositSubheader.style.display = 'none';
         ['cnyAdditionalInfo','cnyhpAdditionalInfo','eidAdditionalInfo','eidhpAdditionalInfo'].forEach(id => {

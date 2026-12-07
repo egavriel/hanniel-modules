@@ -20,6 +20,11 @@
       "price": 70000,
       "template": "christmas"
     },
+    "Double choco overnight oats::christmas": {
+      "name": "Double choco overnight oats",
+      "price": 42000,
+      "template": "christmas"
+    },
     "Etoile duo::christmas": {
       "name": "Etoile duo",
       "price": 349000,
@@ -40,6 +45,11 @@
       "price": 420000,
       "template": "christmas"
     },
+    "Merry Bear::christmas": {
+      "name": "Merry Bear",
+      "price": 70000,
+      "template": "christmas"
+    },
     "Noel Tin (3 Pax Cookies)::christmas": {
       "name": "Noel Tin (3 Pax Cookies)",
       "price": 188000,
@@ -53,6 +63,21 @@
     "Single Jingle Ride (Big Jar)::christmas": {
       "name": "Single Jingle Ride (Big Jar)",
       "price": 210000,
+      "template": "christmas"
+    },
+    "Single Madeleine (Christmas)::christmas": {
+      "name": "Single Madeleine (Christmas)",
+      "price": 15000,
+      "template": "christmas"
+    },
+    "Strawberry overnight oats::christmas": {
+      "name": "Strawberry overnight oats",
+      "price": 42000,
+      "template": "christmas"
+    },
+    "Tiramisu overnight oats::christmas": {
+      "name": "Tiramisu overnight oats",
+      "price": 42000,
       "template": "christmas"
     },
     "Le Duo Coffret (Jar of 2)::christmashp": {
@@ -78,6 +103,11 @@
     "Nyonya Lapis Cap Tong (Big Bite Size)::christmashp": {
       "name": "Nyonya Lapis Cap Tong (Big Bite Size)",
       "price": 229000,
+      "template": "christmashp"
+    },
+    "Single Madeleine (Christmas)::christmashp": {
+      "name": "Single Madeleine (Christmas)",
+      "price": 15000,
       "template": "christmashp"
     },
     "Almond choco oat::cny": {

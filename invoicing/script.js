@@ -229,7 +229,7 @@ function switchTemplate(templateId) {
     } else if (templateId === 'christmas' || templateId === 'christmashp') {
         // Christmas 2026 — INVOICE top-right, BILL TO pushed below top-left gift art
         invoiceHeader.style.visibility = 'visible';
-        headerSection.style.marginBottom = '100px';
+        headerSection.style.marginBottom = '160px';
         if (footerContainer) footerContainer.style.bottom = (templateId === 'christmashp') ? '395px' : '275px';
         if (depositSubheader) depositSubheader.style.display = 'none';
         ['cnyAdditionalInfo','cnyhpAdditionalInfo','eidAdditionalInfo','eidhpAdditionalInfo'].forEach(id => {

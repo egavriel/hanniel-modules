@@ -234,7 +234,7 @@ function switchTemplate(templateId) {
         // Invoice No/Date: +20px clear of the INVOICE wordmark; BILL TO stays put (160 - 20)
         if (invoiceMetaEl) invoiceMetaEl.style.marginTop = '28px';
         headerSection.style.marginBottom = '140px';
-        if (footerContainer) footerContainer.style.bottom = (templateId === 'christmashp') ? '395px' : '275px';
+        if (footerContainer) footerContainer.style.bottom = (templateId === 'christmashp') ? '395px' : christmasFooterBottom();
         if (depositSubheader) depositSubheader.style.display = 'none';
         ['cnyAdditionalInfo','cnyhpAdditionalInfo','eidAdditionalInfo','eidhpAdditionalInfo'].forEach(id => {
             const el = document.getElementById(id);
@@ -408,6 +408,7 @@ function addItemRow() {
         </td>
     `;
     tbody.appendChild(tr);
+    applyRowAwareFooter();
 }
 
 function removeRow(btn) {
@@ -509,7 +510,21 @@ function calculateGrandTotal() {
     toggleFooterRows();
 }
 
+// Little Hanniel Christmas: 5+ item rows reach the Delivery Fee / Grand Total
+// band at 275px, so drop it to 240px (still clear of the bottom candy-cane art).
+function christmasFooterBottom() {
+    const rows = document.querySelectorAll('#invoiceItems tr').length;
+    return rows >= 5 ? '240px' : '275px';
+}
+
+function applyRowAwareFooter() {
+    if (currentTemplate !== 'christmas') return;
+    const footerContainer = document.getElementById('footer-positioning-container');
+    if (footerContainer) footerContainer.style.bottom = christmasFooterBottom();
+}
+
 function toggleFooterRows() {
+    applyRowAwareFooter();
     const discountSelect = document.getElementById('specialDiscount');
     const courtesyInput = document.getElementById('courtesyAdjustmentInput');
     const footer = document.getElementById('invoiceFooter');

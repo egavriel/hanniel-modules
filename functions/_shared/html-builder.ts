@@ -111,6 +111,8 @@ export function buildInvoiceHtml(result: InvoiceResult, bgBase64: string): strin
   const showFooter = hasDiscount || hasCourtesy || isDPorFI;
 
   // Build item rows
+  // Little Hanniel Christmas: 5+ rows -> drop the totals band to 240px.
+  const footerBottom = result.template === "christmas" && result.items.length >= 5 ? "240px" : config.footerBottom;
   const itemRowsHtml = result.items
     .map((item) => {
       const descriptionHtml =
@@ -336,7 +338,7 @@ export function buildInvoiceHtml(result: InvoiceResult, bgBase64: string): strin
         : notesHtml}
 
       <!-- Footer -->
-      <div style="position:absolute; bottom:${config.footerBottom}; left:0; width:100%; padding:0 48px; z-index:20;">
+      <div style="position:absolute; bottom:${footerBottom}; left:0; width:100%; padding:0 48px; z-index:20;">
         <div style="display:flex; justify-content:space-between; align-items:flex-end;">
           <!-- Delivery Fee -->
           <div style="display:flex; align-items:center; gap:8px; font-size:1.25rem; font-weight:bold; ${deliveryFeeStyle} margin-bottom:8px;">

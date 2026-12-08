@@ -35,6 +35,16 @@
       "price": 420000,
       "template": "christmas"
     },
+    "Le Petit Coffret (Jar of 1)::christmas": {
+      "name": "Le Petit Coffret (Jar of 1)",
+      "price": 120000,
+      "template": "christmas"
+    },
+    "Le Petit Coffret Nastar (Jar of 1)::christmas": {
+      "name": "Le Petit Coffret Nastar (Jar of 1)",
+      "price": 130000,
+      "template": "christmas"
+    },
     "Merry Bear::christmas": {
       "name": "Merry Bear",
       "price": 70000,
@@ -43,6 +53,21 @@
     "Noel Tin (3 Pax Cookies)::christmas": {
       "name": "Noel Tin (3 Pax Cookies)",
       "price": 188000,
+      "template": "christmas"
+    },
+    "Nyonya Lapis Cap Tong (10x10x5.5)::christmas": {
+      "name": "Nyonya Lapis Cap Tong (10x10x5.5)",
+      "price": 250000,
+      "template": "christmas"
+    },
+    "Nyonya Lapis Cap Tong (Big Bite Size)::christmas": {
+      "name": "Nyonya Lapis Cap Tong (Big Bite Size)",
+      "price": 229000,
+      "template": "christmas"
+    },
+    "Pomegranate Juice::christmas": {
+      "name": "Pomegranate Juice",
+      "price": 60000,
       "template": "christmas"
     },
     "Raisin oat::christmas": {

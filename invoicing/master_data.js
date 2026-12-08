@@ -94,6 +94,7 @@ const MASTER_DATA = {
     "Le Duo Coffret (Jar of 2)::christmashp": { name: "Le Duo Coffret (Jar of 2)", price: 250000, template: "christmashp" },
     "Le Grand Coffret (Jar of 4)::christmashp": { name: "Le Grand Coffret (Jar of 4)", price: 499000, template: "christmashp" },
     "Le Petit Coffret (Jar of 1)::christmashp": { name: "Le Petit Coffret (Jar of 1)", price: 120000, template: "christmashp" },
+    "Le Petit Coffret Nastar (Jar of 1)::christmashp": { name: "Le Petit Coffret Nastar (Jar of 1)", price: 130000, template: "christmashp" },
     "Lunar Bloom Tin::cny": { name: "Lunar Bloom Tin", price: 188000, template: "cny" },
     "MSW Snowskin (6pc)::hanniel": { name: "MSW Snowskin (6pc)", price: 419000, template: "hanniel" },
     "MSW Snowskin (6pc)::hanniel-dp": { name: "MSW Snowskin (6pc)", price: 419000, template: "hanniel-dp" },

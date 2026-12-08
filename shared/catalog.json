@@ -5,16 +5,6 @@
       "price": 70000,
       "template": "christmas"
     },
-    "Christmas Hampers Tin::christmas": {
-      "name": "Christmas Hampers Tin",
-      "price": 159000,
-      "template": "christmas"
-    },
-    "Custom Christmas Hampers::christmas": {
-      "name": "Custom Christmas Hampers",
-      "price": 50000,
-      "template": "christmas"
-    },
     "Double choco oat::christmas": {
       "name": "Double choco oat cookies",
       "price": 70000,

@@ -7,6 +7,7 @@ const MASTER_DATA = {
     "Amara Set::eidhp": { name: "Amara Set", price: 299000, template: "eidhp" },
     "Banana Loaf::hanniel": { name: "Banana Loaf", price: 40000, template: "hanniel" },
     "Banana Loaf::hanniel-dp": { name: "Banana Loaf", price: 40000, template: "hanniel-dp" },
+    "Banana Loaf::hanniel-fi": { name: "Banana Loaf", price: 40000, template: "hanniel-fi" },
     "Banana Loaf::moon": { name: "Banana Loaf", price: 40000, template: "moon" },
     "Biskuit Bijen Hitam::cnyhp": { name: "Biskuit Bijen Hitam", price: 89000, template: "cnyhp" },
     "Biskuit Kacang Almond Renda::cnyhp": { name: "Biskuit Kacang Almond Renda", price: 89000, template: "cnyhp" },

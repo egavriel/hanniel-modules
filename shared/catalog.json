@@ -545,6 +545,11 @@
       "price": 239000,
       "template": "hanniel-dp"
     },
+    "Banana Loaf::hanniel-fi": {
+      "name": "Banana Loaf",
+      "price": 40000,
+      "template": "hanniel-fi"
+    },
     "Cookies Jar (L)::hanniel-fi": {
       "name": "Cookies Jar (L)",
       "price": 170000,

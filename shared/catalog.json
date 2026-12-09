@@ -330,6 +330,11 @@
       "price": 70000,
       "template": "hanniel"
     },
+    "Full Month Hampers::hanniel": {
+      "name": "Full Month Hampers",
+      "price": 130000,
+      "template": "hanniel"
+    },
     "Full Month Hampers (Cost Price)::hanniel": {
       "name": "Full Month Hampers (Cost Price)",
       "price": 70000,
@@ -475,6 +480,11 @@
       "price": 70000,
       "template": "hanniel-dp"
     },
+    "Full Month Hampers::hanniel-dp": {
+      "name": "Full Month Hampers",
+      "price": 130000,
+      "template": "hanniel-dp"
+    },
     "Full Month Hampers (Cost Price)::hanniel-dp": {
       "name": "Full Month Hampers (Cost Price)",
       "price": 70000,
@@ -598,6 +608,11 @@
     "Double choco overnight oats::hanniel-fi": {
       "name": "Double choco overnight oats",
       "price": 42000,
+      "template": "hanniel-fi"
+    },
+    "Full Month Hampers::hanniel-fi": {
+      "name": "Full Month Hampers",
+      "price": 130000,
       "template": "hanniel-fi"
     },
     "Full Month Hampers (Cost Price)::hanniel-fi": {

@@ -112,6 +112,7 @@ const MASTER_DATA = {
     "Madeleine Bear (2pc)::hanniel": { name: "Madeleine Bear (2pc)", price: 23000, template: "hanniel" },
     "Madeleine Bear (2pc)::hanniel-dp": { name: "Madeleine Bear (2pc)", price: 23000, template: "hanniel-dp" },
     "Madeleine Bear (2pc)::hanniel-fi": { name: "Madeleine Bear (2pc)", price: 23000, template: "hanniel-fi" },
+    "Merry Bear Stick::christmas": { name: "Merry Bear Stick", price: 25000, template: "christmas" },
     "Merry Bear::christmas": { name: "Merry Bear", price: 70000, template: "christmas" },
     "Noel Tin (3 Pax Cookies)::christmas": { name: "Noel Tin (3 Pax Cookies)", price: 188000, template: "christmas" },
     "Noor Royale Set::eidhp": { name: "Noor Royale Set", price: 978000, template: "eidhp" },

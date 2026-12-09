@@ -50,6 +50,11 @@
       "price": 70000,
       "template": "christmas"
     },
+    "Merry Bear Stick::christmas": {
+      "name": "Merry Bear Stick",
+      "price": 25000,
+      "template": "christmas"
+    },
     "Noel Tin (3 Pax Cookies)::christmas": {
       "name": "Noel Tin (3 Pax Cookies)",
       "price": 188000,

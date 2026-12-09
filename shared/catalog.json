@@ -252,7 +252,7 @@
     },
     "Banana Loaf::hanniel": {
       "name": "Banana Loaf",
-      "price": 38000,
+      "price": 40000,
       "template": "hanniel"
     },
     "Bulgogi Gimbap::hanniel": {
@@ -427,7 +427,7 @@
     },
     "Banana Loaf::hanniel-dp": {
       "name": "Banana Loaf",
-      "price": 38000,
+      "price": 40000,
       "template": "hanniel-dp"
     },
     "Cookies Jar (L)::hanniel-dp": {
@@ -672,7 +672,7 @@
     },
     "Banana Loaf::moon": {
       "name": "Banana Loaf",
-      "price": 38000,
+      "price": 40000,
       "template": "moon"
     },
     "Bulgogi Gimbap::moon": {

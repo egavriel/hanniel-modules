@@ -70,6 +70,16 @@
       "price": 229000,
       "template": "christmas"
     },
+    "Petite Bun::christmas": {
+      "name": "Petite Bun",
+      "price": 12000,
+      "template": "christmas"
+    },
+    "Petite Bun (B5G1)::christmas": {
+      "name": "Petite Bun (B5G1)",
+      "price": 60000,
+      "template": "christmas"
+    },
     "Pomegranate Juice::christmas": {
       "name": "Pomegranate Juice",
       "price": 60000,

@@ -5,6 +5,11 @@
       "price": 70000,
       "template": "christmas"
     },
+    "Custom Hampers Cookies::christmas": {
+      "name": "Custom Hampers Cookies",
+      "price": 40000,
+      "template": "christmas"
+    },
     "Double choco oat::christmas": {
       "name": "Double choco oat cookies",
       "price": 70000,

@@ -43,6 +43,7 @@ const MASTER_DATA = {
     "Custom Hampers Banana Loaf::moon": { name: "Custom Hampers Banana Loaf", price: 45000, template: "moon" },
     "Custom Hampers Cookies Banana::hanniel": { name: "Custom Hampers Cookies Banana", price: 80000, template: "hanniel" },
     "Custom Hampers Cookies Banana::moon": { name: "Custom Hampers Cookies Banana", price: 80000, template: "moon" },
+    "Custom Hampers Cookies::christmas": { name: "Custom Hampers Cookies", price: 40000, template: "christmas" },
     "Custom Hampers Cookies::hanniel": { name: "Custom Hampers Cookies", price: 40000, template: "hanniel" },
     "Custom Hampers Cookies::hanniel-dp": { name: "Custom Hampers Cookies", price: 40000, template: "hanniel-dp" },
     "Custom Hampers Cookies::hanniel-fi": { name: "Custom Hampers Cookies", price: 40000, template: "hanniel-fi" },

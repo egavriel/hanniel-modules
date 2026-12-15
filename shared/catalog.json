@@ -75,6 +75,11 @@
       "price": 229000,
       "template": "christmas"
     },
+    "Overnight Oats - Christmas::christmas": {
+      "name": "Overnight Oats - Christmas",
+      "price": 45000,
+      "template": "christmas"
+    },
     "Petite Bun::christmas": {
       "name": "Petite Bun",
       "price": 12000,

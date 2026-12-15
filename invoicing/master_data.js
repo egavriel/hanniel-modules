@@ -121,6 +121,7 @@ const MASTER_DATA = {
     "Nyonya Lapis Cap Tong (10x10x5.5)::christmashp": { name: "Nyonya Lapis Cap Tong (10x10x5.5)", price: 250000, template: "christmashp" },
     "Nyonya Lapis Cap Tong (Big Bite Size)::christmas": { name: "Nyonya Lapis Cap Tong (Big Bite Size)", price: 229000, template: "christmas" },
     "Nyonya Lapis Cap Tong (Big Bite Size)::christmashp": { name: "Nyonya Lapis Cap Tong (Big Bite Size)", price: 229000, template: "christmashp" },
+    "Overnight Oats - Christmas::christmas": { name: "Overnight Oats - Christmas", price: 45000, template: "christmas" },
     "Petite Bun (B5G1)::christmas": { name: "Petite Bun (B5G1)", price: 60000, template: "christmas" },
     "Petite Bun (B5G1)::hanniel": { name: "Petite Bun (B5G1)", price: 60000, template: "hanniel" },
     "Petite Bun (B5G1)::hanniel-dp": { name: "Petite Bun (B5G1)", price: 60000, template: "hanniel-dp" },

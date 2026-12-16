@@ -91,6 +91,7 @@ const MASTER_DATA = {
     "Kombucha (1L)::hanniel": { name: "Kombucha (1L)", price: 125000, template: "hanniel" },
     "Kombucha (1L)::hanniel-dp": { name: "Kombucha (1L)", price: 125000, template: "hanniel-dp" },
     "Kombucha (1L)::hanniel-fi": { name: "Kombucha (1L)", price: 125000, template: "hanniel-fi" },
+    "Kombucha (250ml)::christmas": { name: "Kombucha (250ml)", price: 30000, template: "christmas" },
     "Kombucha (250ml)::hanniel": { name: "Kombucha (250ml)", price: 30000, template: "hanniel" },
     "Kombucha (250ml)::hanniel-dp": { name: "Kombucha (250ml)", price: 30000, template: "hanniel-dp" },
     "Kombucha (250ml)::hanniel-fi": { name: "Kombucha (250ml)", price: 30000, template: "hanniel-fi" },

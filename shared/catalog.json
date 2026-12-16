@@ -40,6 +40,11 @@
       "price": 420000,
       "template": "christmas"
     },
+    "Kombucha (250ml)::christmas": {
+      "name": "Kombucha (250ml)",
+      "price": 30000,
+      "template": "christmas"
+    },
     "Le Petit Coffret (Jar of 1)::christmas": {
       "name": "Le Petit Coffret (Jar of 1)",
       "price": 120000,

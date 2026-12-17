@@ -98,6 +98,7 @@ const MASTER_DATA = {
     "Kombucha (250ml)::moon": { name: "Kombucha (250ml)", price: 30000, template: "moon" },
     "Kuih Nenas::cnyhp": { name: "Kuih Nenas", price: 99000, template: "cnyhp" },
     "Le Duo Coffret (Jar of 2)::christmashp": { name: "Le Duo Coffret (Jar of 2)", price: 250000, template: "christmashp" },
+    "Le Grand Coffret (Jar of 4)::christmas": { name: "Le Grand Coffret (Jar of 4)", price: 499000, template: "christmas" },
     "Le Grand Coffret (Jar of 4)::christmashp": { name: "Le Grand Coffret (Jar of 4)", price: 499000, template: "christmashp" },
     "Le Petit Coffret (Jar of 1)::christmas": { name: "Le Petit Coffret (Jar of 1)", price: 120000, template: "christmas" },
     "Le Petit Coffret (Jar of 1)::christmashp": { name: "Le Petit Coffret (Jar of 1)", price: 120000, template: "christmashp" },

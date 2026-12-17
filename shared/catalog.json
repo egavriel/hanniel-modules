@@ -45,6 +45,11 @@
       "price": 30000,
       "template": "christmas"
     },
+    "Le Grand Coffret (Jar of 4)::christmas": {
+      "name": "Le Grand Coffret (Jar of 4)",
+      "price": 499000,
+      "template": "christmas"
+    },
     "Le Petit Coffret (Jar of 1)::christmas": {
       "name": "Le Petit Coffret (Jar of 1)",
       "price": 120000,

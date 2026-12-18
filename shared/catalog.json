@@ -5,6 +5,11 @@
       "price": 70000,
       "template": "christmas"
     },
+    "Banana Loaf::christmas": {
+      "name": "Banana Loaf",
+      "price": 40000,
+      "template": "christmas"
+    },
     "Custom Hampers Cookies::christmas": {
       "name": "Custom Hampers Cookies",
       "price": 40000,
@@ -43,6 +48,11 @@
     "Kombucha (250ml)::christmas": {
       "name": "Kombucha (250ml)",
       "price": 30000,
+      "template": "christmas"
+    },
+    "Le Duo Coffret (Jar of 2)::christmas": {
+      "name": "Le Duo Coffret (Jar of 2)",
+      "price": 250000,
       "template": "christmas"
     },
     "Le Grand Coffret (Jar of 4)::christmas": {

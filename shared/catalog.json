@@ -422,7 +422,7 @@
     },
     "Madeleine Bear (2pc)::hanniel": {
       "name": "Madeleine Bear (2pc)",
-      "price": 23000,
+      "price": 25000,
       "template": "hanniel"
     },
     "Petite Bun::hanniel": {
@@ -457,7 +457,7 @@
     },
     "Single Madeleine::hanniel": {
       "name": "Single Madeleine",
-      "price": 14000,
+      "price": 15000,
       "template": "hanniel"
     },
     "Snowskin Assorted 6 Var::hanniel": {
@@ -567,7 +567,7 @@
     },
     "Madeleine Bear (2pc)::hanniel-dp": {
       "name": "Madeleine Bear (2pc)",
-      "price": 23000,
+      "price": 25000,
       "template": "hanniel-dp"
     },
     "Petite Bun::hanniel-dp": {
@@ -592,7 +592,7 @@
     },
     "Single Madeleine::hanniel-dp": {
       "name": "Single Madeleine",
-      "price": 14000,
+      "price": 15000,
       "template": "hanniel-dp"
     },
     "Snowskin Assorted 6 Var::hanniel-dp": {
@@ -697,7 +697,7 @@
     },
     "Madeleine Bear (2pc)::hanniel-fi": {
       "name": "Madeleine Bear (2pc)",
-      "price": 23000,
+      "price": 25000,
       "template": "hanniel-fi"
     },
     "Petite Bun::hanniel-fi": {
@@ -722,7 +722,7 @@
     },
     "Single Madeleine::hanniel-fi": {
       "name": "Single Madeleine",
-      "price": 14000,
+      "price": 15000,
       "template": "hanniel-fi"
     },
     "Snowskin Assorted 6 Var::hanniel-fi": {
